@@ -19,7 +19,7 @@
     "dev:all": "pm2 start pm2.config.js && pm2 logs"
   },
   "devDependencies": {
-    "pm2": "^7.0.1",
+    "pm2": "^7.1.4",
     "typescript": "~5.8.3"
   }
 }
